@@ -1,6 +1,6 @@
 # History of Co-dfns
 
-Aaron W. Hsu <arcfide@sacrideo.us>
+Aaron W. Hsu <arcfide@sacrideo.us>  
 Indiana University
 
 Copyright (c) 2014. All rights reserved.
