@@ -45,11 +45,12 @@ Lenore Mullin, "A Mathematics of Arrays."
 
 1. Finish formalization
 2. Develop compiler passes
-  a. CnC SA Folding
-  b. Eliminate Non-deterministic Garbage Collection
-  c. Eliminate unnecessary runtime checks for SA
+  1. CnC SA Folding
+  2. Eliminate Non-deterministic Garbage Collection
+  3. Eliminate unnecessary runtime checks for SA
 3. Prototype implementation
 
+Example:
 
 	∇R←S LIFE G;L;I;O
 	 L←{C←+⌿¯1 0 1∘.⊖¯1 0 1⌽(3,⍴⍵)⍴⍵
