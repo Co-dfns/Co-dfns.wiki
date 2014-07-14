@@ -7,4 +7,4 @@ This document is updated every Monday at the end of Iteration Planning to identi
 **Stories/Spikes:** #34
 
 **Tasks:**  
-Aaron: #33 , #30 , #29
+Aaron: [[#33|issues/33]] , #30 , #29
