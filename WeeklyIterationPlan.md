@@ -4,7 +4,7 @@ This document is updated every Monday at the end of Iteration Planning to identi
 
 **Iteration #:** 10  
 **Project Velocity:** 0 Story Weeks, 3 Task Days  
-**Stories/Spikes:** [#18](../issues/18),[#15](../issues/15)
+**Stories/Spikes:** [#18](../issues/18)
 
 **Tasks:**  
 Aaron: [#41](../issues/41) [#54](../issues/54)
