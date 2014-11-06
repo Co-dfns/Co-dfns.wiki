@@ -5,6 +5,4 @@ of interest to the Co-dfns community here.
 
 1. Technical Documentation
   1. [Building and Using Co-dfns](BuildingAndUsing)
-  2. [Weekly Iteration Plan](WeeklyIterationPlan)
-
 
