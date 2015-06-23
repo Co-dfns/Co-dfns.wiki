@@ -9,4 +9,5 @@ of interest to the Co-dfns community here.
 3. Technical Documentation
   1. [Building and Using Co-dfns](BuildingAndUsing)
   2. [Style Guide](Style_Guide)
+  3. [Testing Procedures](TestingProcedures)
 
