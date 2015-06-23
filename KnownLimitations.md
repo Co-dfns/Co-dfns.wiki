@@ -34,4 +34,5 @@ for users to track progress on the issue over time.
 * [#130](../issues/130) Constant functions (or functions that are folded 
   into constants) error out
 * [#221](../issues/221) Errors do not provide debugging information
+* [#224](../issues/224) The Windows experience could be improved
 
