@@ -1,18 +1,40 @@
 # Building and Using Co-dfns
 
-To build the Co-dfns compiler, ensure the following build requirements have 
-been met:
+The Co-dfns compiler comes shipped as a single namespace that is ready to use. 
+by importing the `codfns` workspace you can access the `C.Fix` function and 
+use it to compile a namespace script. 
 
-1. Dyalog APL 14.0 or better
-2. LLVM/Clang 3.3+
+    <file root> codfns.C.Fix <namespace script>
 
-You can then simply enter `make` at the project root and you should
-get a `Codfns.dyalog` namespace and `libcodfns.so` shared object to use.
-Before using the Codfns namespace, the compiler must be configured. Set the
-following namespace variables:
+The `namespace script` should be a vector of character vectors. The `file root`
+should be the prefix to be used to compile the namespace. The compiler will 
+create the following files based on the root:
 
-Variable        | Description
---------------- | ----------------------------------------------------------
-`CodfnsRuntime` | The path to the `libcodfns.so` including the object name.
+    <root>_<COMPILER>.log
+    <root>_<COMPILER>.c
+    <root>_<COMPILER>.so
 
+Where `<COMPILER>` is derived from the `C.COMPILER` setting, which should be 
+either `gcc` or `icc`. The scripts used to launch the external compilers can 
+be found in the `C` namespace (inside of the `codfns` namespace) and may be 
+tweaked for your particular platform and setup. Windows users may want to use 
+different compiler flags and either disable or tweak the logging portions, as 
+well as use different file extensions by default.
+
+The compiler requires a working C compiler such as gcc or icc. It also requires 
+Dyalog APL 14.0 or better. Clang should work as a compiler with an appropriate 
+`C.clang` function based off of the `C.gcc` function. 
+
+## Developers
+
+To develop Co-dfns, there are two main functions in the `codfns.dws` workspace 
+to use.
+
+The `RELOAD` function slurps in the latest namespaces from the `Compiler/` 
+directory and brings them into the `#.codfns` namespace. 
+
+The `TEST` function launches the testing suite. 
+
+All editing should be conducted on the files in the `Compiler/` directories, 
+and not in the workspace itself, in order to maintain indenting and structure. 
 
