@@ -14,6 +14,8 @@ for users to track progress on the issue over time.
 * [#154](../issues/154) Character type is not supported
 * [#182](../issues/182) Bracket Assignment is not supported
 * [#220](../issues/220) We do not support the `f←` syntax
+* [#222](../issues/222) Namespaces must be closed (no free variables)
+* [#223](../issues/223) Nested namespaces are not supported
 
 ## Runtime Features
 
