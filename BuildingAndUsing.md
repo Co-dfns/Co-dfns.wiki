@@ -35,6 +35,12 @@ directory and brings them into the `#.codfns` namespace.
 
 The `TEST` function launches the testing suite. 
 
+For running the tests it is recommended to use a maximum workspace size of at
+least around 4Gb, otherwise some of the tests will fail. This can be
+accomplished by starting mapl like so:
+ 
+    MAXWS=4G mapl codfns.dws
+
 All editing should be conducted on the files in the `Compiler/` directories, 
 and not in the workspace itself, in order to maintain indenting and structure. 
 
