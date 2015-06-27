@@ -33,7 +33,10 @@ to use.
 The `RELOAD` function slurps in the latest namespaces from the `Compiler/` 
 directory and brings them into the `#.codfns` namespace. 
 
-The `TEST` function launches the testing suite. 
+The `TEST` function launches the testing suite. To run an individual test file 
+instead of the entire suite, you can invoke the `#.UT.run` function manually:
+
+    #.UT.run <test_file_path>
 
 For running the tests it is recommended to use a maximum workspace size of at
 least around 4Gb, otherwise some of the tests will fail. This can be
@@ -43,4 +46,3 @@ accomplished by starting mapl like so:
 
 All editing should be conducted on the files in the `Compiler/` directories, 
 and not in the workspace itself, in order to maintain indenting and structure. 
-
