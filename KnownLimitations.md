@@ -26,6 +26,7 @@ for users to track progress on the issue over time.
 * [#179](../issues/179) Bracket/Squad indexing is limited
 * [#180](../issues/180) Operator support is limited
 * [#181](../issues/181) Shy and no result values are not supported
+* [#228](../issues/228) Not (~) does not signal DOMAIN ERROR on non-Boolean arguments
 
 ## Usability
 
