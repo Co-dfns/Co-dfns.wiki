@@ -30,7 +30,6 @@ for users to track progress on the issue over time.
 
 ## Usability
 
-* [#212](../issues/212) Left arguments are not handled robustly
 * [#211](../issues/211) Fixing a namespace fixes it at the top-level
 * [#130](../issues/130) Constant functions (or functions that are folded 
   into constants) error out
