@@ -10,4 +10,9 @@ of interest to the Co-dfns community here.
   1. [Building and Using Co-dfns](BuildingAndUsing)
   2. [Style Guide](Style_Guide)
   3. [Testing Procedures](TestingProcedures)
+  4. Architecture
+    1. Parsing
+    2. Compilation
+    3. Code Generation
+      1. [Code Generation for Non-scalar Primitive Functions](CodeGenNonscalarPrimitives.md)
 
