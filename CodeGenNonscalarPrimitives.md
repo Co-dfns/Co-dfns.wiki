@@ -99,4 +99,10 @@ Name | Argument | Field
 The left and right arguments should be considered read only and not mutable. 
 Only the result should be modified in any way.
 
+There is also sometimes the need to know the total size of an array. This is 
+more rarely useful and requires computation to use. Thus, instead of populating 
+these values (the array element counts `zc`, `rc`, and `lc`) in the general 
+commond case, it is more useful to just declare them with an appropriate seed 
+value of 1 and then allow primitives that wish to do so, fill those values 
+with meaningful information.
 
